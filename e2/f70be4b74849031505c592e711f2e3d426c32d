@@ -1,0 +1,23 @@
+app/layout.tsx
+  4b1c3ffcfe9d7339 120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.1",
+  "base_commit_sha": "e2f70be4b74849031505c592e711f2e3d426c32d",
+  "prompts": {
+    "4b1c3ffcfe9d7339": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "130f4ff3-21e2-4a38-ae36-e46735bc97a9",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "I-ju Lin",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 2,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  }
+}
